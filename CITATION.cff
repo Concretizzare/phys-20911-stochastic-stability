@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and the version of the Lean companion you used."
+title: "Three stability questions in Shaikhet (2025): Lean companion"
+type: software
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-12-01
+repository-code: "https://github.com/Concretizzare/phys-20911-stochastic-stability"
+authors:
+  - family-names: Colleluori
+    given-names: Davide
+    affiliation: Independent researcher
+    orcid: "https://orcid.org/0009-0009-5145-5279"
+keywords:
+  - stochastic delay differential equations
+  - mean-square stability
+  - stabilization by noise
+  - Euler-Maruyama
+  - Lean 4
+preferred-citation:
+  type: unpublished
+  title: "Three stability questions in Shaikhet (2025)"
+  authors:
+    - family-names: Colleluori
+      given-names: Davide
+      affiliation: Independent researcher
+      orcid: "https://orcid.org/0009-0009-5145-5279"
+  year: 2026

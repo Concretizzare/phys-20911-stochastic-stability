@@ -1,0 +1,9 @@
+Three stability questions in Shaikhet (2025)
+Code copyright 2026 Davide Colleluori.
+
+This distribution includes Lean code adapted from work by Raphael Coelho
+(MathFin) and Kexing Ying (Mathlib). The original Apache 2.0 notices are
+preserved in the relevant Lean sources.
+
+https://github.com/formal-applied-math/formal-mathfin
+https://github.com/leanprover-community/mathlib4
