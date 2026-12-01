@@ -4,6 +4,8 @@ Preprint and reproducibility files for three questions in Leonid Shaikhet's 2025
 
 **Author** Davide Colleluori, Independent researcher. [ORCID](https://orcid.org/0009-0009-5145-5279)
 
+**Preprint v1.0.0** [Zenodo, DOI 10.5281/zenodo.24703060](https://doi.org/10.5281/zenodo.24703060). [Unsolved Science submission](https://github.com/Okidoki9903/unsolved-science/pull/3095)
+
 ## Results
 
 - **§2.** An exact fixed-delay example disproves the extension of a delay-free mean-square threshold to the delayed equation. An exponential bound for the deterministic resolvent yields a sufficient condition for time-dependent noise power, including Brownian noise and compensated Poisson jumps. The scalar renewal criterion for constant noise has antecedents in the literature cited in the preprint.
