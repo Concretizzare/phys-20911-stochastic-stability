@@ -43,9 +43,9 @@ done
 
 The bridge from the integrating-factor process to the same Itô solution predicate on all localized windows is analytical. The Gaussian refutation and the 1994 appendix are also analytical. The Lean files record their assumptions in the theorem statements. Each of the seven sources passed the Unsolved Science Lean axiom audit locally. For the largest §2 file the local audit used Lean's modular import setup to meet the local time cap. [Unsolved Science Lean checker](https://github.com/Okidoki9903/unsolved-science/blob/main/tools/lean_check.py)
 
-## AI assistance
+## Contributions and use of AI
 
-Davide Colleluori directed the work and is responsible for the preprint. OpenAI Codex provided substantial assistance with mathematics, literature searches, Lean formalization, and drafting and editing. Anthropic Claude Opus and Fable assisted with mathematical checks and comments on the proofs.
+Davide Colleluori directed the project and submitted the result. OpenAI Codex agents developed the derivations and the Lean proofs, and drafted the manuscript. Claude Opus and Claude Fable (Anthropic) checked the mathematics and commented on the proofs.
 
 ## Licenses
 
